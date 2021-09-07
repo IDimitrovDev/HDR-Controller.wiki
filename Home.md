@@ -21,9 +21,20 @@ Available configurable settings in the app are:
 ## Installation
  By downloading the [latest release](https://github.com/IDimitrovDev/HDR-Controller/releases/) and extracting the files from the zip archive.
  Then double click on the certificate HDRControllerPackage_1.0.1.0_x64.cer which will bring a window with information about the certificate. 
+
 ![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/certificate_install.png)
+
 Choosing <Install certificate> button, which will start the certificate installation process. 
+
 ![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/certificate_import_wizard.png)
+
 Then <Browse> and in the chooser "Trusted Root certification Authorities"
+
 ![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/certificate_store.png)
-After the certificate is installed, double click HDRControllerPackage_1.0.1.0_x64.msix(if requires a "Open with" app - "App Installer" has to be selected ![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/msix_app_chooser.png)) and selecting Install.
+
+After the certificate is installed, double click HDRControllerPackage_1.0.1.0_x64.msix(if requires a "Open with" app - "App Installer" has to be selected 
+
+![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/msix_app_chooser.png)
+
+Select Install.
+![](https://github.com/IDimitrovDev/HDR-Controller/blob/main/screens/installer.png)
